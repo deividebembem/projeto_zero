@@ -23,14 +23,18 @@ const Cliente = sequelize.define('Cliente', {
 const api = express()
 api.use(cors())
 api.use(express.json())
-
 const port = 3001
 
 //Cadastrar um novo cliente.
 api.post('/clientes', async (req, res) => {
     try {
+        //Virão do Bruno
             const {nome, email, telefone} = req.body
+
+            //Salvando na tabela do banco de dados.
             const novoCliente = await Cliente.create({ nome, email, telefone})
+
+            //Resposta da API.
             res.status(201).json({ mensagem: 'Cliente cadastrado com sucesso!',
                 cliente: novoCliente
             })
