@@ -1,0 +1,19 @@
+{
+    "clientes" : [
+        {
+            "id": 1,
+            "nome": "João Silva",
+            "email": "joao.silva@example.com"
+        },
+        {
+            "id": 2,
+            "nome": "Maria Oliveira",
+            "email": "maria.oliveira@example.com"
+        },
+        {
+            "id": 3,
+            "nome": "Carlos Santos",
+            "email": "carlos.santos@example.com"
+        }
+    ]
+}
